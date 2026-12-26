@@ -1,5 +1,9 @@
 # DHRUMIL SHAH 🍪
 
+[Website](https://dhoom0000.github.io)
+[LinkedIn](https://linkedin.com/in/dhrumil-shah-bssl)
+[Resume](https://dhoom0000.github.io/assets/Dhrumil_Shah.pdf)
+
 `Rust` `Tokio` `TypeScript` `AWS` `C#` `SQL` `C++` `MATLAB` `Metasploit Framework`
 
 `Systems Engineering` `Cyber Security` `Software Development`
