@@ -3,6 +3,7 @@
 **[Website](https://dhoom0000.github.io)** &nbsp;
 **[LinkedIn](https://linkedin.com/in/dhrumil-shah-bssl)** &nbsp;
 **[Resume](https://dhoom0000.github.io/assets/Dhrumil_Shah.pdf)** &nbsp;
+**[Email](mailto:dhrumilshah.exc@outlook.com?subject=Connect%20Request%20From%20Portfolio)**
 
 `Rust` `Tokio` `TypeScript` `AWS` `C#` `SQL` `C++` `MATLAB` `Metasploit Framework`
 
